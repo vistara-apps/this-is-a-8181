@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: hsl(220 15% 10%);
+  --accent: hsl(10 80% 50%);
+  --primary: hsl(220 80% 50%);
+  --surface: hsl(220 15% 15%);
+  --text-primary: hsl(0 0% 95%);
+  --text-secondary: hsl(0 0% 75%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+canvas {
+  display: block;
+  border: 1px solid hsl(220 15% 25%);
+}
+
+.code-block {
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+}
